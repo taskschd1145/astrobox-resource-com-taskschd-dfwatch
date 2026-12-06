@@ -24,10 +24,14 @@
   "links": [],
   "downloads": {
     "xmrw5": {
-      "version": "1.4.0",
-      "file_name": "downloads/com.taskschd.dfwatch.release.1.4.0.rpk",
-      "versionCode": 22,
+      "version": "1.4.1",
+      "file_name": "downloads/com.taskschd.dfwatch.release.1.4.1.rpk",
+      "versionCode": 26,
       "updatelogs": [
+        {
+          "version": "1.4.1",
+          "content": "-改进了烽火地带行动页上方的UI显示"
+        },
         {
           "version": "1.4.0",
           "content": "-对性能进行了优化，提升加载速度，减少红米Watch6重启问题\n-新增“零号大坝-永夜”\n-强化了自动战斗算法，并修复了自动战斗的bug\n-取消了分肢体的受伤情况显示\n-新增“玩家信息”菜单\n-将“系统”界面移动到了主菜单\n-取消了“急救喷雾”作为消耗品，该物品将作为收藏品\n-打暗号，绕行概率提升至100%，且打暗号有可能触发敌人送礼\n-绕行时间提高至2分钟\n-将部分物品名称更改的更加详细\n-对部分不足10000哈夫币的6级子弹涨价\n-AWM子弹降价至10万\n-支持删除存档"
@@ -75,10 +79,14 @@
       ]
     },
     "xmrw6": {
-      "version": "1.4.0",
-      "file_name": "downloads/com.taskschd.dfwatch.release.1.4.0.rpk",
-      "versionCode": 22,
+      "version": "1.4.1",
+      "file_name": "downloads/com.taskschd.dfwatch.release.1.4.1.rpk",
+      "versionCode": 26,
       "updatelogs": [
+        {
+          "version": "1.4.1",
+          "content": "-改进了烽火地带行动页上方的UI显示"
+        },
         {
           "version": "1.4.0",
           "content": "-对性能进行了优化，提升加载速度，减少红米Watch6重启问题\n-新增“零号大坝-永夜”\n-强化了自动战斗算法，并修复了自动战斗的bug\n-取消了分肢体的受伤情况显示\n-新增“玩家信息”菜单\n-将“系统”界面移动到了主菜单\n-取消了“急救喷雾”作为消耗品，该物品将作为收藏品\n-打暗号，绕行概率提升至100%，且打暗号有可能触发敌人送礼\n-绕行时间提高至2分钟\n-将部分物品名称更改的更加详细\n-对部分不足10000哈夫币的6级子弹涨价\n-AWM子弹降价至10万\n-支持删除存档"
@@ -126,10 +134,14 @@
       ]
     },
     "xmrw5xring": {
-      "version": "1.4.0",
-      "file_name": "downloads/com.taskschd.dfwatch.release.1.4.0.rpk",
-      "versionCode": 22,
+      "version": "1.4.1",
+      "file_name": "downloads/com.taskschd.dfwatch.release.1.4.1.rpk",
+      "versionCode": 26,
       "updatelogs": [
+        {
+          "version": "1.4.1",
+          "content": "-改进了烽火地带行动页上方的UI显示"
+        },
         {
           "version": "1.4.0",
           "content": "-对性能进行了优化，提升加载速度，减少红米Watch6重启问题\n-新增“零号大坝-永夜”\n-强化了自动战斗算法，并修复了自动战斗的bug\n-取消了分肢体的受伤情况显示\n-新增“玩家信息”菜单\n-将“系统”界面移动到了主菜单\n-取消了“急救喷雾”作为消耗品，该物品将作为收藏品\n-打暗号，绕行概率提升至100%，且打暗号有可能触发敌人送礼\n-绕行时间提高至2分钟\n-将部分物品名称更改的更加详细\n-对部分不足10000哈夫币的6级子弹涨价\n-AWM子弹降价至10万\n-支持删除存档"
@@ -177,10 +189,14 @@
       ]
     },
     "xmb10p": {
-      "version": "1.4.0",
-      "file_name": "downloads/com.taskschd.dfwatch.release.1.4.0.rpk",
-      "versionCode": 22,
+      "version": "1.4.1",
+      "file_name": "downloads/com.taskschd.dfwatch.release.1.4.1.rpk",
+      "versionCode": 26,
       "updatelogs": [
+        {
+          "version": "1.4.1",
+          "content": "-改进了烽火地带行动页上方的UI显示"
+        },
         {
           "version": "1.4.0",
           "content": "-对性能进行了优化，提升加载速度，减少红米Watch6重启问题\n-新增“零号大坝-永夜”\n-强化了自动战斗算法，并修复了自动战斗的bug\n-取消了分肢体的受伤情况显示\n-新增“玩家信息”菜单\n-将“系统”界面移动到了主菜单\n-取消了“急救喷雾”作为消耗品，该物品将作为收藏品\n-打暗号，绕行概率提升至100%，且打暗号有可能触发敌人送礼\n-绕行时间提高至2分钟\n-将部分物品名称更改的更加详细\n-对部分不足10000哈夫币的6级子弹涨价\n-AWM子弹降价至10万\n-支持删除存档"
@@ -228,10 +244,14 @@
       ]
     },
     "xmb9p": {
-      "version": "1.4.0",
-      "file_name": "downloads/com.taskschd.dfwatch.release.1.4.0.rpk",
-      "versionCode": 22,
+      "version": "1.4.1",
+      "file_name": "downloads/com.taskschd.dfwatch.release.1.4.1.rpk",
+      "versionCode": 26,
       "updatelogs": [
+        {
+          "version": "1.4.1",
+          "content": "-改进了烽火地带行动页上方的UI显示"
+        },
         {
           "version": "1.4.0",
           "content": "-对性能进行了优化，提升加载速度，减少红米Watch6重启问题\n-新增“零号大坝-永夜”\n-强化了自动战斗算法，并修复了自动战斗的bug\n-取消了分肢体的受伤情况显示\n-新增“玩家信息”菜单\n-将“系统”界面移动到了主菜单\n-取消了“急救喷雾”作为消耗品，该物品将作为收藏品\n-打暗号，绕行概率提升至100%，且打暗号有可能触发敌人送礼\n-绕行时间提高至2分钟\n-将部分物品名称更改的更加详细\n-对部分不足10000哈夫币的6级子弹涨价\n-AWM子弹降价至10万\n-支持删除存档"
