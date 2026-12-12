@@ -24,10 +24,14 @@
   "links": [],
   "downloads": {
     "xmrw5": {
-      "version": "1.5.0",
-      "file_name": "downloads/com.taskschd.dfwatch.release.1.5.0.rpk",
-      "versionCode": 28,
+      "version": "1.5.1",
+      "file_name": "downloads/com.taskschd.dfwatch.release.1.5.1.rpk",
+      "versionCode": 34,
       "updatelogs": [
+        {
+          "version": "1.5.1",
+          "content": "-修复小米手环9Pro的严重死机问题\n-改进了ui"
+        },
         {
           "version": "1.5.0",
           "content": "注意：当你点击部分按键发现没有反应时，稍作等待，即可加载好\n-修改部分UI，使得在手环下更好操作\n-当你前往未开放或不满足条件的地点时，您将无法前往\n-优化了流畅度\n-增加了零号大坝黑夜行动，前夜，长夜，终夜\n-可以查看对局记录，以及保存对局日志，可在设置中进行设置"
@@ -83,10 +87,14 @@
       ]
     },
     "xmrw6": {
-      "version": "1.5.0",
-      "file_name": "downloads/com.taskschd.dfwatch.release.1.5.0.rpk",
-      "versionCode": 28,
+      "version": "1.5.1",
+      "file_name": "downloads/com.taskschd.dfwatch.release.1.5.1.rpk",
+      "versionCode": 34,
       "updatelogs": [
+        {
+          "version": "1.5.1",
+          "content": "-修复小米手环9Pro的严重死机问题\n-改进了ui"
+        },
         {
           "version": "1.5.0",
           "content": "注意：当你点击部分按键发现没有反应时，稍作等待，即可加载好\n-修改部分UI，使得在手环下更好操作\n-当你前往未开放或不满足条件的地点时，您将无法前往\n-优化了流畅度\n-增加了零号大坝黑夜行动，前夜，长夜，终夜\n-可以查看对局记录，以及保存对局日志，可在设置中进行设置"
@@ -142,10 +150,14 @@
       ]
     },
     "xmrw5xring": {
-      "version": "1.5.0",
-      "file_name": "downloads/com.taskschd.dfwatch.release.1.5.0.rpk",
-      "versionCode": 28,
+      "version": "1.5.1",
+      "file_name": "downloads/com.taskschd.dfwatch.release.1.5.1.rpk",
+      "versionCode": 34,
       "updatelogs": [
+        {
+          "version": "1.5.1",
+          "content": "-修复小米手环9Pro的严重死机问题\n-改进了ui"
+        },
         {
           "version": "1.5.0",
           "content": "注意：当你点击部分按键发现没有反应时，稍作等待，即可加载好\n-修改部分UI，使得在手环下更好操作\n-当你前往未开放或不满足条件的地点时，您将无法前往\n-优化了流畅度\n-增加了零号大坝黑夜行动，前夜，长夜，终夜\n-可以查看对局记录，以及保存对局日志，可在设置中进行设置"
@@ -201,10 +213,14 @@
       ]
     },
     "xmb10p": {
-      "version": "1.5.0",
-      "file_name": "downloads/com.taskschd.dfwatch.release.1.5.0.rpk",
-      "versionCode": 28,
+      "version": "1.5.1",
+      "file_name": "downloads/com.taskschd.dfwatch.release.1.5.1.rpk",
+      "versionCode": 34,
       "updatelogs": [
+        {
+          "version": "1.5.1",
+          "content": "-修复小米手环9Pro的严重死机问题\n-改进了ui"
+        },
         {
           "version": "1.5.0",
           "content": "注意：当你点击部分按键发现没有反应时，稍作等待，即可加载好\n-修改部分UI，使得在手环下更好操作\n-当你前往未开放或不满足条件的地点时，您将无法前往\n-优化了流畅度\n-增加了零号大坝黑夜行动，前夜，长夜，终夜\n-可以查看对局记录，以及保存对局日志，可在设置中进行设置"
@@ -260,10 +276,14 @@
       ]
     },
     "xmb9p": {
-      "version": "1.5.0",
-      "file_name": "downloads/com.taskschd.dfwatch.release.1.5.0.rpk",
-      "versionCode": 28,
+      "version": "1.5.1",
+      "file_name": "downloads/com.taskschd.dfwatch.release.1.5.1.rpk",
+      "versionCode": 34,
       "updatelogs": [
+        {
+          "version": "1.5.1",
+          "content": "-修复小米手环9Pro的严重死机问题\n-改进了ui"
+        },
         {
           "version": "1.5.0",
           "content": "注意：当你点击部分按键发现没有反应时，稍作等待，即可加载好\n-修改部分UI，使得在手环下更好操作\n-当你前往未开放或不满足条件的地点时，您将无法前往\n-优化了流畅度\n-增加了零号大坝黑夜行动，前夜，长夜，终夜\n-可以查看对局记录，以及保存对局日志，可在设置中进行设置"
@@ -320,6 +340,11 @@
     }
   },
   "ext": {
+    "forceUpdate": {
+      "version": "1.5.1",
+      "strategy": "prompt",
+      "reason": "-修复小米手环9Pro的严重死机问题\n-改进了ui"
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
