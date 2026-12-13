@@ -13,7 +13,7 @@
       "media/Vela_Virtual_Device-2026-10-05-19-25-02.png"
     ],
     "icon": "media/logo.png",
-    "cover": "media/IMG_259758_1200x800.jpg",
+    "cover": "media/图片2.webp",
     "author": [
       {
         "name": "Taskschd1145",
@@ -360,6 +360,14 @@
     }
   },
   "ext": {
-    "enableAstroBoxCreatorFeatures": true
+    "enableAstroBoxCreatorFeatures": true,
+    "bundledResources": {
+      "recommended": [
+        {
+          "type": "plugin",
+          "id": "三角洲行动同步器"
+        }
+      ]
+    }
   }
 }
