@@ -24,10 +24,14 @@
   "links": [],
   "downloads": {
     "xmrw5": {
-      "version": "2.1.1",
-      "file_name": "downloads/com.taskschd.dfwatch.release.2.1.1.rpk",
-      "versionCode": 52,
+      "version": "2.1.2",
+      "file_name": "downloads/com.taskschd.dfwatch.release.2.1.2.rpk",
+      "versionCode": 53,
       "updatelogs": [
+        {
+          "version": "2.1.2",
+          "content": "-现在可以删除不需要的地图资源了，如删除最大的AZ3可一点程度下缓解重启卡顿以及闪退，也可以删除一整个模式的资源，如需下回，请覆盖安装"
+        },
         {
           "version": "2.1.1",
           "content": "-修复了有时退出要画好多次才能退出的问题\n-修复了UI问题"
@@ -99,10 +103,14 @@
       ]
     },
     "xmrw6": {
-      "version": "2.1.1",
-      "file_name": "downloads/com.taskschd.dfwatch.release.2.1.1.rpk",
-      "versionCode": 52,
+      "version": "2.1.2",
+      "file_name": "downloads/com.taskschd.dfwatch.release.2.1.2.rpk",
+      "versionCode": 53,
       "updatelogs": [
+        {
+          "version": "2.1.2",
+          "content": "-现在可以删除不需要的地图资源了，如删除最大的AZ3可一点程度下缓解重启卡顿以及闪退，也可以删除一整个模式的资源，如需下回，请覆盖安装"
+        },
         {
           "version": "2.1.1",
           "content": "-修复了有时退出要画好多次才能退出的问题\n-修复了UI问题"
@@ -174,10 +182,14 @@
       ]
     },
     "xmrw5xring": {
-      "version": "2.1.1",
-      "file_name": "downloads/com.taskschd.dfwatch.release.2.1.1.rpk",
-      "versionCode": 52,
+      "version": "2.1.2",
+      "file_name": "downloads/com.taskschd.dfwatch.release.2.1.2.rpk",
+      "versionCode": 53,
       "updatelogs": [
+        {
+          "version": "2.1.2",
+          "content": "-现在可以删除不需要的地图资源了，如删除最大的AZ3可一点程度下缓解重启卡顿以及闪退，也可以删除一整个模式的资源，如需下回，请覆盖安装"
+        },
         {
           "version": "2.1.1",
           "content": "-修复了有时退出要画好多次才能退出的问题\n-修复了UI问题"
@@ -249,10 +261,14 @@
       ]
     },
     "xmb10p": {
-      "version": "2.1.1",
-      "file_name": "downloads/com.taskschd.dfwatch.release.2.1.1.rpk",
-      "versionCode": 52,
+      "version": "2.1.2",
+      "file_name": "downloads/com.taskschd.dfwatch.release.2.1.2.rpk",
+      "versionCode": 53,
       "updatelogs": [
+        {
+          "version": "2.1.2",
+          "content": "-现在可以删除不需要的地图资源了，如删除最大的AZ3可一点程度下缓解重启卡顿以及闪退，也可以删除一整个模式的资源，如需下回，请覆盖安装"
+        },
         {
           "version": "2.1.1",
           "content": "-修复了有时退出要画好多次才能退出的问题\n-修复了UI问题"
@@ -324,10 +340,14 @@
       ]
     },
     "xmb9p": {
-      "version": "2.1.1",
-      "file_name": "downloads/com.taskschd.dfwatch.release.2.1.1.rpk",
-      "versionCode": 52,
+      "version": "2.1.2",
+      "file_name": "downloads/com.taskschd.dfwatch.release.2.1.2.rpk",
+      "versionCode": 53,
       "updatelogs": [
+        {
+          "version": "2.1.2",
+          "content": "-现在可以删除不需要的地图资源了，如删除最大的AZ3可一点程度下缓解重启卡顿以及闪退，也可以删除一整个模式的资源，如需下回，请覆盖安装"
+        },
         {
           "version": "2.1.1",
           "content": "-修复了有时退出要画好多次才能退出的问题\n-修复了UI问题"
